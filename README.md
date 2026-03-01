@@ -6,4 +6,4 @@ BushDoofOps does not collect, store, or share any personal information. We do no
 
 The app does not require you to create an account or provide any personal details.
 
-If you have any questions, contact us at: bushdoofops@gmail.com
+If you have any questions, contact us at: revealingmind@gmail.com
